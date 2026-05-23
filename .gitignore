@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment files - NEVER commit these
+.env
+server/.env
+client/.env
+
+# Build output
+client/dist/
+
+# Uploads (temp files)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
